@@ -21,8 +21,9 @@ device. This policy explains exactly what it collects and where that data goes.
 
 ## What Owlarm records
 
-- **Front-camera photos** — captured when someone fails your lock screen (best-effort;
-  the OS only permits this on some attempts).
+- **Camera photos** — captured when someone fails your lock screen (best-effort; the OS only
+  permits this on some attempts). The front (selfie) camera by default; if you choose the
+  **Both** camera option, a rear-camera photo is taken as well.
 - **Event details** — the date/time of the failed attempt and the number of attempts.
 - **Location** — *optional*; only if you grant location permission, so an alert can
   say where the phone was.
@@ -48,7 +49,7 @@ You are the data controller for anything your device captures and sends.
 
 ## Permissions and why
 
-- **Camera** — to take the intruder photo.
+- **Camera** — to take the intruder photo (front, or front + rear if you pick "Both").
 - **Location** (optional) — to include where a failed unlock happened.
 - **Device Admin** — *listen-only*, solely to be notified of failed unlock attempts.
   Owlarm can never lock, wipe, or otherwise control your phone.
